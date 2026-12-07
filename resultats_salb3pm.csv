@@ -1,0 +1,17 @@
+instance,n,m,cycle_time,heur_status,heur_temps,heur_pic,exact_status,exact_temps,exact_pic,gain_absolu,gain_pourcent,variante
+bowman1,8,5,20,Optimal,0.003381,194,Optimal,0.147814,164,30,15.46,original
+bowman1_plus30,8,5,26,Optimal,0.002438,164,Optimal,0.417036,115,49,29.88,plus30
+jackson1,11,8,7,Optimal,0.006104,234,Optimal,0.149168,179,55,23.5,original
+jackson1_plus30,11,8,10,Optimal,0.008707,173,Optimal,1.019487,126,47,27.17,plus30
+jackson2,11,3,21,Optimal,0.002537,94,Optimal,9.464238,65,29,30.85,original
+jackson2_plus30,11,3,28,Optimal,0.002633,115,Optimal,4.067276,47,68,59.13,plus30
+jaeschke1,9,8,6,Optimal,0.00333,248,Optimal,0.035286,248,0,0.0,original
+jaeschke1_plus30,9,8,8,Optimal,0.0039,210,Optimal,0.094142,194,16,7.62,plus30
+jaeschke2,9,3,18,Optimal,0.001551,123,Optimal,1.298389,78,45,36.59,original
+jaeschke2_plus30,9,3,24,Optimal,0.001741,103,Optimal,9.699009,66,37,35.92,plus30
+mansoor1,11,4,48,Optimal,0.002656,146,Optimal,3.721417,145,1,0.68,original
+mansoor1_plus30,11,4,63,Optimal,0.003576,134,Optimal,123.46682,100,34,25.37,plus30
+mertens1,7,6,6,Optimal,0.003141,125,Optimal,0.018458,104,21,16.8,original
+mertens1_plus30,7,6,8,Optimal,0.002828,117,Optimal,0.050643,77,40,34.19,plus30
+mertens2,7,2,18,Optimal,0.00115,60,Optimal,0.107012,49,11,18.33,original
+mertens2_plus30,7,2,24,Optimal,0.00084,67,Optimal,0.317901,49,18,26.87,plus30

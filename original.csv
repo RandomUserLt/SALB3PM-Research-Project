@@ -1,0 +1,9 @@
+instance,n,m,cycle_time,heur_status,heur_temps,heur_pic,exact_status,exact_temps,exact_pic,gain_absolu,gain_pourcent,variante
+bowman1,8,5,20,Optimal,0.003569,194,Optimal,0.149201,164,30,15.46,original
+jackson1,11,8,7,Optimal,0.006177,234,Optimal,0.144252,179,55,23.5,original
+jackson2,11,3,21,Optimal,0.002515,94,Optimal,9.249032,65,29,30.85,original
+jaeschke1,9,8,6,Optimal,0.003291,248,Optimal,0.035161,248,0,0.0,original
+jaeschke2,9,3,18,Optimal,0.001622,123,Optimal,1.276365,78,45,36.59,original
+mansoor1,11,4,48,Optimal,0.002611,146,Optimal,3.726018,145,1,0.68,original
+mertens1,7,6,6,Optimal,0.00329,125,Optimal,0.018487,104,21,16.8,original
+mertens2,7,2,18,Optimal,0.00124,60,Optimal,0.104739,49,11,18.33,original

@@ -1,0 +1,28 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Documents personnels
+*.docx
+*.pdf
+
+# Fichiers locaux
+GRAPHIQUES/VISUALISER_OUTPUT.txt
+*_backup.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Windows
+Thumbs.db
+Desktop.ini
